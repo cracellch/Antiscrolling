@@ -7,7 +7,7 @@ export default function IndexScreen() {
   const inactivityTimer = useRef<NodeJS.Timeout | null>(null);
   const intervalTimer = useRef<NodeJS.Timeout | null>(null);
 
-  // Intervalo que suma 1s mientras scrollActive = true
+  // Intervalo que suma 1s mientras s scrollActive = true
   useEffect(() => {
     if (!intervalTimer.current) {
       intervalTimer.current = setInterval(() => {
